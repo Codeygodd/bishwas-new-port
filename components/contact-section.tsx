@@ -70,7 +70,7 @@ export default function ContactSection() {
   }
 
   const socialLinks = [
-    { href: "https://github.com/bishwaspandey", label: "GitHub profile", Icon: Github },
+    { href: "https://github.com/Codeygodd", label: "GitHub profile", Icon: Github },
     { href: "https://linkedin.com/in/bishwas-pandey", label: "LinkedIn profile", Icon: Linkedin },
     { href: "https://instagram.com/bishwasthegr8", label: "Instagram profile", Icon: Instagram },
     { href: "https://kaggle.com/bishwaspandey", label: "Kaggle profile", Icon: BarChart3 },
