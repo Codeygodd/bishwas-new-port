@@ -38,8 +38,8 @@ export default function ContactSection() {
 
     try {
       await emailjs.send(
-        "service_gfcc45n",
-        "template_km7cy0q",
+        "service_9nomxlj",
+        "template_hder6l8",
         {
           from_name: formData.name,
           from_email: formData.email,
