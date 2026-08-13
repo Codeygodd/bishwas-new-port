@@ -39,13 +39,7 @@ const projects = [
     tags: ["React", "Node.js", "Express"],
   },
   {
-    title: "Wrouple - Crypto Trading",
-    description:
-      "Cryptocurrency trading platform with real-time market data, portfolio tracking, and secure transaction management.",
-    url: "#",
-    image: "/images/wrouple-crypto.png",
-    tags: ["React", "TypeScript", "Web3"],
-  },
+    
 ]
 
 export default function ProjectsSection() {
