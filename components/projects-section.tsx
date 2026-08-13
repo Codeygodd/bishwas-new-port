@@ -38,8 +38,7 @@ const projects = [
     image: "/images/smit-gifts.png",
     tags: ["React", "Node.js", "Express"],
   },
-  {
-    
+  {  
 ]
 
 export default function ProjectsSection() {
