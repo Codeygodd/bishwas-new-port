@@ -38,8 +38,8 @@ export default function ContactSection() {
 
     try {
       await emailjs.send(
-        "service_w4jk0rj",
-        "template_5ln31k4",
+        "service_gfcc45n",
+        "template_km7cy0q",
         {
           from_name: formData.name,
           from_email: formData.email,
@@ -102,7 +102,7 @@ export default function ContactSection() {
             <div className="space-y-3">
               <div className="flex items-center space-x-3 border-l-4 border-white pl-4">
                 <Mail className="w-5 h-5 text-white" />
-                <span className="text-white font-bold">pandeybiswas1@gmail.com</span>
+                <span className="text-white font-bold">bishwaspandey2065@gmail.com</span>
               </div>
               <div className="flex items-center space-x-3 border-l-4 border-white pl-4">
                 <Phone className="w-5 h-5 text-white" />
